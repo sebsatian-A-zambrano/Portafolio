@@ -25,9 +25,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Update page title
         if (currentLanguage === 'pt-BR') {
-            document.title = 'Sebastian A. Zambrano | Analista de Dados & Automação Industrial';
+            document.title = 'Sebastian A. Zambrano | Desenvolvimento de Software, APIs & Tecnologia Industrial';
         } else {
-            document.title = 'Sebastian A. Zambrano | Analista de Datos & Automatización Industrial';
+            document.title = 'Sebastian A. Zambrano | Desarrollo de Software, APIs y Tecnología Industrial';
         }
 
         // Update navigation
@@ -95,9 +95,10 @@ document.addEventListener('DOMContentLoaded', () => {
         if (skillsTitle) {
             skillsTitle.innerHTML = `${t.skills.title} <span class="highlight">${t.skills.titleHighlight}</span>`;
         }
-        if (skillCards[0]) skillCards[0].textContent = t.skills.analysis;
-        if (skillCards[1]) skillCards[1].textContent = t.skills.automation;
+        if (skillCards[0]) skillCards[0].textContent = t.skills.development;
+        if (skillCards[1]) skillCards[1].textContent = t.skills.analysis;
         if (skillCards[2]) skillCards[2].textContent = t.skills.industrial;
+        if (skillCards[3]) skillCards[3].textContent = t.skills.automation;
 
         // Experience Section
         const experienceTitle = document.querySelector('#experience .section-title');
