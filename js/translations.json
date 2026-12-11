@@ -1,134 +1,136 @@
 {
-  "pt-BR": {
-    "nav": {
-      "about": "Sobre",
-      "skills": "Skills",
-      "experience": "Experiência",
-      "projects": "Projetos",
-      "presentations": "Apresentações",
-      "contact": "Contato"
+    "pt-BR": {
+        "nav": {
+            "about": "Sobre",
+            "skills": "Skills",
+            "experience": "Experiência",
+            "projects": "Projetos",
+            "presentations": "Apresentações",
+            "contact": "Contato"
+        },
+        "hero": {
+            "subtitle": "Estudante de Engenharia de Sistemas | Desenvolvimento de Software & Tecnologia Industrial",
+            "title": "Transformando Dados em",
+            "titleHighlight": "Inteligência Industrial",
+            "description": "Estudante de Engenharia de Sistemas e profissional de tecnologia. Desenvolvo aplicações, APIs e automações para conectar sistemas e transformar dados industriais em informação útil, com Python, JavaScript/TypeScript, Node.js, React, SQL, Power Platform e PI System.",
+            "viewProjects": "Ver Projetos",
+            "contact": "Entrar em Contato",
+            "scroll": "Scroll"
+        },
+        "stats": {
+            "experience": "Anos de experiência",
+            "projects": "Projetos em destaque",
+            "efficiency": "Frentes tecnológicas"
+        },
+        "about": {
+            "title": "Sobre",
+            "titleHighlight": "Mim",
+            "description1": "Sou estudante de Engenharia de Sistemas e atuo profissionalmente na área de tecnologia. Tenho experiência prática em desenvolvimento de sistemas, APIs, automação e análise de dados aplicada à indústria.",
+            "description2": "Na DEXCO S.A., desenvolvo aplicações e integrações para processos de operação e qualidade. Trabalho com Python, JavaScript/TypeScript, Node.js, React, APIs REST, SQL, PI System, SAP, Power BI, Grafana, Streamlit e Power Automate para organizar dados, automatizar fluxos e apoiar decisões industriais.",
+            "education": "Engenharia de Sistemas (cursando)",
+            "mechanics": "Formação Full Stack (em andamento)",
+            "universidade": "Unicesumar",
+            "senai": "Dev em Dobro"
+        },
+        "skills": {
+            "title": "Minhas",
+            "titleHighlight": "Habilidades",
+            "analysis": "Dados & Business Intelligence",
+            "automation": "Automação & Integração",
+            "industrial": "Sistemas Industriais & IoT",
+            "development": "Desenvolvimento de Software & APIs"
+        },
+        "experience": {
+            "title": "Jornada",
+            "titleHighlight": "Profissional",
+            "position": "Tecnologia | Sistemas, APIs & Automação Industrial",
+            "company": "DEXCO S.A.",
+            "period": "Fev 2023 - Presente"
+        },
+        "projects": {
+            "title": "Projetos",
+            "titleHighlight": "Reais"
+        },
+        "contact": {
+            "title": "Entre em",
+            "titleHighlight": "Contato",
+            "subtitle": "Desenvolvimento de sistemas, integração de dados e automação industrial.",
+            "connectLinkedin": "Conecte-se comigo",
+            "followInstagram": "Siga meu trabalho",
+            "whatsappText": "+55 14 99124-6031",
+            "emailText": "sebas0andres0zambrano@gmail.com"
+        },
+        "footer": "Todos os direitos reservados",
+        "presentations": {
+            "title": "Recompilação Profissional de Projetos",
+            "subtitle": "Sebastián Zambrano — Automação & Data Solutions"
+        }
     },
-    "hero": {
-      "subtitle": "Analista de Dados | Automação & Indústria 4.0",
-      "title": "Transformando Dados em",
-      "titleHighlight": "Inteligência Industrial",
-      "description": "Especialista em criar pontes entre dados operacionais e decisões estratégicas. Otimizando processos na DEXCO S.A. através de Python, Power BI, PI System e IA.",
-      "viewProjects": "Ver Projetos",
-      "contact": "Entrar em Contato",
-      "scroll": "Scroll"
-    },
-    "stats": {
-      "experience": "Anos de Experiência",
-      "projects": "Projetos de Automação",
-      "efficiency": "Foco em Eficiência"
-    },
-    "about": {
-      "title": "Sobre",
-      "titleHighlight": "Mim",
-      "description1": "Atuo como Analista de Dados focado em Automação e Indústria 4.0, combinando expertise técnica em sistemas mecânicos com análise de dados avançada. Minha missão é transformar grandes volumes de dados industriais em insights acionáveis que impulsionam a eficiência operacional.",
-      "description2": "Atualmente na DEXCO S.A., lidero iniciativas de digitalização que vão desde a extração de dados brutos do chão de fábrica (PI System) até a visualização executiva (Power BI/Grafana), passando por automações inteligentes (RPA/Python) que eliminam tarefas repetitivas e reduzem erros humanos.",
-      "education": "Análise de Sistemas",
-      "mechanics": "Mecânica Industrial",
-      "universidade": "Unicesumar",
-      "senai": "SENAI"
-    },
-    "skills": {
-      "title": "Minhas",
-      "titleHighlight": "Habilidades",
-      "analysis": "Análise de Dados",
-      "automation": "Automação & RPA",
-      "industrial": "Industrial & IoT"
-    },
-    "experience": {
-      "title": "Jornada",
-      "titleHighlight": "Profissional",
-      "position": "Analista de Dados | Automação & Indústria 4.0",
-      "company": "DEXCO S.A.",
-      "period": "Fev 2024 - Presente"
-    },
-    "projects": {
-      "title": "Projetos",
-      "titleHighlight": "Reais"
-    },
-    "contact": {
-      "title": "Entre em",
-      "titleHighlight": "Contato",
-      "subtitle": "Estou disponível para discutir novos projetos de automação e análise de dados.",
-      "connectLinkedin": "Conecte-se comigo",
-      "followInstagram": "Siga meu trabalho",
-      "whatsappText": "+55 14 99124-6031",
-      "emailText": "sebas0andres0zambrano@gmail.com"
-    },
-    "footer": "Todos os direitos reservados",
-    "presentations": {
-      "title": "Recompilação Profissional de Projetos",
-      "subtitle": "Sebastián Zambrano — Automação & Data Solutions"
+    "es-ES": {
+        "nav": {
+            "about": "Acerca de",
+            "skills": "Habilidades",
+            "experience": "Experiencia",
+            "projects": "Proyectos",
+            "presentations": "Presentaciones",
+            "contact": "Contacto"
+        },
+        "hero": {
+            "subtitle": "Estudiante de Ingeniería de Sistemas | Desarrollo de Software y Tecnología Industrial",
+            "title": "Transformando Datos en",
+            "titleHighlight": "Inteligencia Industrial",
+            "description": "Estudiante de Ingeniería de Sistemas y profesional de tecnología. Desarrollo aplicaciones, APIs y automatizaciones para conectar sistemas y convertir datos industriales en información útil, con Python, JavaScript/TypeScript, Node.js, React, SQL, Power Platform y PI System.",
+            "viewProjects": "Ver Proyectos",
+            "contact": "Contactar",
+            "scroll": "Desplazar"
+        },
+        "stats": {
+            "experience": "Años de experiencia",
+            "projects": "Proyectos destacados",
+            "efficiency": "Frentes tecnológicos"
+        },
+        "about": {
+            "title": "Acerca",
+            "titleHighlight": "de Mí",
+            "description1": "Soy estudiante de Ingeniería de Sistemas y trabajo profesionalmente en el área de tecnología. Tengo experiencia práctica en desarrollo de sistemas, APIs, automatización y análisis de datos aplicado a la industria.",
+            "description2": "En DEXCO S.A., desarrollo aplicaciones e integraciones para procesos de operación y calidad. Trabajo con Python, JavaScript/TypeScript, Node.js, React, APIs REST, SQL, PI System, SAP, Power BI, Grafana, Streamlit y Power Automate para organizar datos, automatizar flujos y apoyar decisiones industriales.",
+            "education": "Ingeniería de Sistemas (en curso)",
+            "mechanics": "Formación Full Stack (en curso)",
+            "universidade": "Unicesumar",
+            "senai": "Dev em Dobro"
+        },
+        "skills": {
+            "title": "Mis",
+            "titleHighlight": "Habilidades",
+            "analysis": "Datos e Inteligencia de Negocio",
+            "automation": "Automatización e Integración",
+            "industrial": "Sistemas Industriales e IoT",
+            "development": "Desarrollo de Software y APIs"
+        },
+        "experience": {
+            "title": "Trayectoria",
+            "titleHighlight": "Profesional",
+            "position": "Tecnología | Sistemas, APIs y Automatización Industrial",
+            "company": "DEXCO S.A.",
+            "period": "Feb 2023 - Presente"
+        },
+        "projects": {
+            "title": "Proyectos",
+            "titleHighlight": "Reales"
+        },
+        "contact": {
+            "title": "Ponte en",
+            "titleHighlight": "Contacto",
+            "subtitle": "Desarrollo de sistemas, integración de datos y automatización industrial.",
+            "connectLinkedin": "Conéctate conmigo",
+            "followInstagram": "Sigue mi trabajo",
+            "whatsappText": "+55 14 99124-6031",
+            "emailText": "sebas0andres0zambrano@gmail.com"
+        },
+        "footer": "Todos los derechos reservados",
+        "presentations": {
+            "title": "Recopilación Profesional de Proyectos",
+            "subtitle": "Sebastián Zambrano — Automatización & Soluciones de Datos"
+        }
     }
-  },
-  "es-ES": {
-    "nav": {
-      "about": "Acerca de",
-      "skills": "Habilidades",
-      "experience": "Experiencia",
-      "projects": "Proyectos",
-      "presentations": "Presentaciones",
-      "contact": "Contacto"
-    },
-    "hero": {
-      "subtitle": "Analista de Datos | Automatización & Industria 4.0",
-      "title": "Transformando Datos en",
-      "titleHighlight": "Inteligencia Industrial",
-      "description": "Especialista en crear puentes entre datos operacionales y decisiones estratégicas. Optimizando procesos en DEXCO S.A. mediante Python, Power BI, PI System e IA.",
-      "viewProjects": "Ver Proyectos",
-      "contact": "Contactar",
-      "scroll": "Desplazar"
-    },
-    "stats": {
-      "experience": "Años de Experiencia",
-      "projects": "Proyectos de Automatización",
-      "efficiency": "Enfoque en Eficiencia"
-    },
-    "about": {
-      "title": "Acerca",
-      "titleHighlight": "de Mí",
-      "description1": "Actúo como Analista de Datos enfocado en Automatización e Industria 4.0, combinando experiencia técnica en sistemas mecánicos con análisis de datos avanzado. Mi misión es transformar grandes volúmenes de datos industriales en insights accionables que impulsen la eficiencia operacional.",
-      "description2": "Actualmente en DEXCO S.A., lidero iniciativas de digitalización que van desde la extracción de datos brutos del piso de fábrica (PI System) hasta la visualización ejecutiva (Power BI/Grafana), pasando por automatizaciones inteligentes (RPA/Python) que eliminan tareas repetitivas y reducen errores humanos.",
-      "education": "Análisis de Sistemas",
-      "mechanics": "Mecánica Industrial",
-      "universidade": "Unicesumar",
-      "senai": "SENAI"
-    },
-    "skills": {
-      "title": "Mis",
-      "titleHighlight": "Habilidades",
-      "analysis": "Análisis de Datos",
-      "automation": "Automatización & RPA",
-      "industrial": "Industrial & IoT"
-    },
-    "experience": {
-      "title": "Trayectoria",
-      "titleHighlight": "Profesional",
-      "position": "Analista de Datos | Automatización & Industria 4.0",
-      "company": "DEXCO S.A.",
-      "period": "Feb 2024 - Presente"
-    },
-    "projects": {
-      "title": "Proyectos",
-      "titleHighlight": "Reales"
-    },
-    "contact": {
-      "title": "Ponte en",
-      "titleHighlight": "Contacto",
-      "subtitle": "Estoy disponible para discutir nuevos proyectos de automatización y análisis de datos.",
-      "connectLinkedin": "Conéctate conmigo",
-      "followInstagram": "Sigue mi trabajo",
-      "whatsappText": "+55 14 99124-6031",
-      "emailText": "sebas0andres0zambrano@gmail.com"
-    },
-    "footer": "Todos los derechos reservados",
-    "presentations": {
-      "title": "Recopilación Profesional de Proyectos",
-      "subtitle": "Sebastián Zambrano — Automatización & Soluciones de Datos"
-    }
-  }
 }
