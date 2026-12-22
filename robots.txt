@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sebsatian-a-zambrano.github.io/Portafolio/sitemap.xml
